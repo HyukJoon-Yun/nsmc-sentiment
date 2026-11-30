@@ -1,0 +1,68 @@
+{
+  "source": "https://github.com/e9t/nsmc",
+  "revision": "cc0670e872d4ac27bfe36c87456783004b39ef6c",
+  "raw_sha256": {
+    "ratings_train.txt": "e03b7d14e9e41be8d464a28057cd25d7396c53e67aa7fd5f7e552c59b0ee2940",
+    "ratings_test.txt": "8ac9f64052f11dbf6ae0acb5e038f03d90a76f0eda7820cfb3a92d02edfcebda"
+  },
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "cleanup": {
+    "official_train": {
+      "raw_rows": 150000,
+      "empty_rows": 5,
+      "conflict_groups": 214,
+      "conflict_rows": 2328,
+      "duplicate_rows": 3693,
+      "removed_for_official_test_overlap": 1030
+    },
+    "official_test": {
+      "raw_rows": 50000,
+      "empty_rows": 3,
+      "conflict_groups": 72,
+      "conflict_rows": 457,
+      "duplicate_rows": 948
+    }
+  },
+  "min_token_frequency": 5,
+  "vocabulary_size_including_special_tokens": 1803,
+  "max_length": 96,
+  "splits": {
+    "train": {
+      "rows": 128650,
+      "labels": [
+        64468,
+        64182
+      ],
+      "sha256": "c1edd047462b3ed9e3576fb5fabaa831f414422139a5a0e6a212f7db51e1e473",
+      "tokens_before_truncation": 4713282,
+      "unknown_tokens": 1806,
+      "unknown_rate": 0.00038317248999741584,
+      "truncated_reviews": 8579
+    },
+    "valid": {
+      "rows": 14294,
+      "labels": [
+        7163,
+        7131
+      ],
+      "sha256": "1e8e54ff502f3d6c21028b9e8189aa25a39c1abb97ad2f2ef30465ec263b85fe",
+      "tokens_before_truncation": 522792,
+      "unknown_tokens": 204,
+      "unknown_rate": 0.0003902125510719368,
+      "truncated_reviews": 933
+    },
+    "test": {
+      "rows": 48592,
+      "labels": [
+        24170,
+        24422
+      ],
+      "sha256": "d77b43588406b416416435b78b1b28623812c6bb398df39777a0501241bcf5ef",
+      "tokens_before_truncation": 1759836,
+      "unknown_tokens": 883,
+      "unknown_rate": 0.0005017512995529129,
+      "truncated_reviews": 3161
+    }
+  }
+}

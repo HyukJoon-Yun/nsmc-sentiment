@@ -1,0 +1,14 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.1,
+  "min_token_frequency": 5,
+  "max_length": 96,
+  "embedding_dim": 24,
+  "channels": 32,
+  "kernel_size": 5,
+  "batch_size": 256,
+  "epochs": 6,
+  "learning_rate": 0.002,
+  "cpu_threads": 1,
+  "dropout": {"B": 0.1, "C": 0.5}
+}

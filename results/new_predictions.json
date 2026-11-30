@@ -1,0 +1,60 @@
+{
+  "model": "B",
+  "predictions": [
+    {
+      "id": 1,
+      "text": "초반은 조금 느렸지만, 마지막 장면이 오래 기억에 남을 만큼 좋았다.",
+      "intended_label": "긍정",
+      "prediction": 1,
+      "prediction_label": "긍정",
+      "probabilities": {
+        "negative": 0.02307712286710739,
+        "positive": 0.976922869682312
+      }
+    },
+    {
+      "id": 2,
+      "text": "배우들 호흡이 정말 좋았고, 잔잔한 음악까지 장면에 잘 어울렸다.",
+      "intended_label": "긍정",
+      "prediction": 1,
+      "prediction_label": "긍정",
+      "probabilities": {
+        "negative": 0.018500197678804398,
+        "positive": 0.9814997911453247
+      }
+    },
+    {
+      "id": 3,
+      "text": "영상은 예쁜데 이야기가 제자리걸음이라 끝까지 보기 힘들었다.",
+      "intended_label": "부정",
+      "prediction": 0,
+      "prediction_label": "부정",
+      "probabilities": {
+        "negative": 0.8169058561325073,
+        "positive": 0.1830940842628479
+      }
+    },
+    {
+      "id": 4,
+      "text": "와, 예고편만 보면 걸작인데 본편에서 건진 건 졸음뿐이네.",
+      "intended_label": "부정",
+      "prediction": 0,
+      "prediction_label": "부정",
+      "probabilities": {
+        "negative": 0.7068313360214233,
+        "positive": 0.2931686341762543
+      }
+    },
+    {
+      "id": 5,
+      "text": "다시 볼 일은 없겠다. 중요한 장면마다 왜 그런 선택을 했는지 이해가 안 됐다.",
+      "intended_label": "부정",
+      "prediction": 0,
+      "prediction_label": "부정",
+      "probabilities": {
+        "negative": 0.6938839554786682,
+        "positive": 0.3061160445213318
+      }
+    }
+  ]
+}
